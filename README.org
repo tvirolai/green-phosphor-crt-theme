@@ -1,13 +1,28 @@
 * Green Phosphor CRT Theme
 
-An Emacs port of the [[https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/ghostty/Green%20Phosphor%20CRT][Green Phosphor CRT]] theme from https://github.com/mbadolato/iTerm2-Color-Schemes.
+An Emacs port of the [[https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/ghostty/Green%20Phosphor%20CRT][Green Phosphor CRT]] theme from https://github.com/mbadolato/iTerm2-Color-Schemes. Based on [[https://protesilaos.com/emacs/modus-themes][Modus themes]].
 
 ** Installation
+
+With Emacs 30 or later, add this to your init file to install from GitHub and load the theme. The package depends on Modus Themes 5.2 or newer, available from GNU ELPA.
 
 #+begin_src emacs-lisp :tangle yes
 (use-package green-phosphor-crt-theme
   :vc (:url "https://github.com/tvirolai/green-phosphor-crt-theme"
-            :rev :newest)
+       :rev :newest)
+  :no-require t
   :config
-  (load-theme 'green-phosphor-crt-theme t))
+  (load-theme 'green-phosphor-crt t))
+#+end_src
+
+On Emacs 29 or later, you can also install it once with =package-vc-install=.
+
+#+begin_src emacs-lisp
+(package-vc-install "https://github.com/tvirolai/green-phosphor-crt-theme")
+#+end_src
+
+Then add this to your init file.
+
+#+begin_src emacs-lisp
+(load-theme 'green-phosphor-crt t)
 #+end_src

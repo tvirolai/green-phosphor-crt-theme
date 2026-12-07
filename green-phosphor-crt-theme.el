@@ -1,6 +1,8 @@
 ;;; green-phosphor-crt-theme.el --- Green phosphor CRT color theme -*- lexical-binding: t; -*-
 
+;; Version: 0.1.0
 ;; Package-Requires: ((emacs "28.1") (modus-themes "5.2.0"))
+;; URL: https://github.com/tvirolai/green-phosphor-crt-theme
 
 ;;; Commentary:
 
@@ -206,4 +208,9 @@ Set these before loading the theme, or reload it after changing them."
  nil
  'green-phosphor-crt-custom-variables)
 
+;;;###autoload
+(when load-file-name
+  (add-to-list 'custom-theme-load-path (file-name-directory load-file-name)))
+
+(provide 'green-phosphor-crt-theme)
 ;;; green-phosphor-crt-theme.el ends here
