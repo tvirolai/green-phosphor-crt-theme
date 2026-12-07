@@ -1,0 +1,13 @@
+* Green Phosphor CRT Theme
+
+An Emacs port of the [[https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/ghostty/Green%20Phosphor%20CRT][Green Phosphor CRT]] theme from https://github.com/mbadolato/iTerm2-Color-Schemes.
+
+** Installation
+
+#+begin_src emacs-lisp :tangle yes
+(use-package green-phosphor-crt-theme
+  :vc (:url "https://github.com/tvirolai/green-phosphor-crt-theme"
+            :rev :newest)
+  :config
+  (load-theme 'green-phosphor-crt-theme t))
+#+end_src
